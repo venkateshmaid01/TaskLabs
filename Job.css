@@ -1,0 +1,440 @@
+*{
+    margin: 0;
+    padding: 0;
+    /*outline: 1px solid red;*/
+}
+:root{
+    --primary: #F8F1FF;
+    
+    --secondary: #fefbf6;
+
+    --accent: #eddfff;
+
+    --accent2: #060536;
+
+    --txt1: #3f3f3f;
+
+    --txt2: #727272;
+
+    --highlight : #df4658;
+
+}
+body{
+    background-color: var(--primary);
+}
+.headr{
+    background-color: var(--accent2);
+}
+#logo{
+    padding: 2vmin;
+    color: var(--primary);
+    font-size: 5vh;
+}
+.highlight{
+    color: var(--highlight);
+}
+.Pbuttons{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.Pbtn{
+    color: #F8F1FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #060536;
+    border-radius: 2vmin;
+    height: 8vmin;
+    width: 25vmin;
+    margin: 2vmin;
+    border: 0px;
+    font-size: 2vmin;
+}
+.Pbtn:hover{
+    background-color: var(--accent);
+    color: #060536;
+}
+.symbs{
+    margin: 1vmin;
+    font-size: 3vh;
+}
+
+#p1{
+    display: block;
+}
+#p2{
+    display: none;
+}
+#p3{
+    display: none;
+}
+#p4{
+    display: none;
+}
+
+.mainH{
+    margin-left: 1vmin;
+    font-size: 4vmax;
+    color: var(--txt1);
+}
+.tchange{
+    color: var(--txt2);
+}
+.txt1{
+    margin-left: 1vmin;
+    color: var(--txt1);
+    font-size: 4vmin;
+}
+.cards{
+    margin-top: 2vmax;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.card{
+    height: 30vmin;
+    width: 40vmin;
+    margin-bottom: 2vmax;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--secondary);
+    font-size: 3vmin;
+    border-radius: 6vmin;
+    color: var(--txt2);
+    box-shadow: 3px 3px 3px;
+    border: 1px solid rgb(204, 203, 203);
+}
+.cardinfo{
+    height: 40%;
+    width: 90%;
+    display: flex;
+    text-align: center;
+    background-color: rgba(255, 0, 0, 0);
+    border: 0px;
+    font-size: 5vmin;
+    color: var(--txt1);
+}
+.cardbtn{
+    height: 18%;
+    width: 80%;
+    border-radius: 2vmin;
+    background-color: #f6efe9;
+    border: 0.1px solid black;
+    box-shadow: 2px 2px 2px;
+    color: var(--txt2);
+}
+.process{
+    width: 90vw;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    background-color: #cdf5e2;
+    border-radius: 4vmin;
+}
+.process div{
+    display: flex;
+    margin: 0vmax 1vmax;
+    color: var(--txt2);
+}
+.arrow{
+    margin: 2vmin;
+    height: 6vmin;
+    width: 6vmin;
+    font-size: 5vmin;
+    display: flex;
+    justify-content: center;
+}
+.process h4{
+    font-size: 6vmin;
+    color: var(--txt1);
+}
+.process h3{
+    margin-left: 2vmin;
+    font-size: 6vmin;
+    color: var(--txt1);
+}
+.process h6{
+    font-size: 4vmin;
+    margin-left: 2vmin;
+    color: var(--txt2);
+}
+.pnum{
+    height: 7vmin;
+    width: 7vmin;
+    font-size: 5vmin;
+    border: 1px solid;
+    border-radius: 1vmin;
+    background-color: var(--accent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #060536;
+}
+.Psteps{
+    display: flex;
+    flex-direction: column;
+    font-size: 4vmin;
+}
+.foot{
+    display: flex;
+    justify-content: center;
+    font-size: 2vmin;
+    color: var(--txt1);
+    margin: 2vmin;
+}
+.stepName{
+    margin-left: 2vmin;
+    color: var(--txt1);
+    font-size: 6vmin;
+}
+.stepNum{
+    margin: 2vmin 0 0 3vmin;
+    color: var(--txt2);
+    font-size: 3vmin;
+}
+.stepDecr{
+    margin-left: 2vmin;
+    color: var(--txt2);
+    font-size: 3vmin;
+}
+.navbar{
+    background-color: var(--secondary);
+    display: flex;
+    margin: 10vmin 0 ; 
+    justify-content: space-between;
+    justify-self: center;
+    border: 1px solid black;
+    min-height: 15vmin;
+    max-width: 90vw;
+    width: 110vmin;
+    border-radius: 3vmin;
+    flex-wrap: wrap;
+}
+.inputs{
+    margin: 2vmin;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 4vmin;
+    color: var(--txt1);
+}
+#jname{
+    color: var(--txt1);
+    width:100%;
+    height: 50%;
+    border-radius: 2vmin;
+    display: flex;
+    text-align: center;
+    border: 1px solid black;
+    background-color: var(--accent);
+    box-shadow:inset 0vmin 0.2vmin 0.5vmin;
+    font-size: 3.5vmin;
+}
+.list{
+    width: 100%;
+    min-height: 20vmax;
+    font-size: 3vmin;
+    color: var(--text2);
+    list-style-position: inside;
+    margin: 2vmin;
+}
+.list li{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.addbuttons{
+    display: flex;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    margin-right: 2vmin;
+    width: 15vmin;
+    height: 9vmin;
+    border-radius: 3vmin;
+    box-shadow: 0.2vmin 0.2vmin 0.2vmin rgb(111, 110, 110);
+    background-color: var(--accent2);
+    color: var(--primary);
+    font-size: 3.5vmin;
+}
+.addbuttons:hover{
+    background-color: #cdf5e2;
+    color: var(--txt1);
+}
+.jbox{
+    display: flex;
+    justify-self: center;
+    max-width: 90vw;
+    width: 110vmin;
+    border: 1px solid black;
+    background-color: var(--secondary);
+    border-radius: 3vmin;
+    min-height: 30vmax;
+    flex-wrap: wrap;
+}
+.jbox span{
+    margin: 2vmin;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 4vmin;
+    color: var(--txt2);
+    flex-basis: 100%;
+}
+.clearJ{
+    width: fit-content;
+    height: fit-content;
+    background-color: var(--secondary);
+    border: 0px;
+    color: var(--highlight);
+    font-size: 3vmin;
+}
+.clearJ:hover{
+    color: var(--accent2);
+}
+.delete-job{
+    font-size: 3vmin;
+    color: var(--highlight);
+    width: fit-content;
+    height: fit-content;
+    background-color: var(--secondary);
+    border: 0px;
+}
+.delete-job:hover{
+    color: var(--accent2);
+}
+.nav1{
+    flex-basis: 100%;
+    display: flex;
+    flex-direction: row;
+    height: 13vmin;
+}
+.nav1 p{
+    margin-top: 5vmin;
+}
+#depBtn{
+    margin: 0 auto 1vmin ;
+}
+.inpdeps{
+    color: var(--txt1);
+    width: 40vmin;
+    height: 6vmin;
+    border-radius: 2vmin;
+    display: flex;
+    text-align: center;
+    border: 1px solid black;
+    background-color: var(--accent);
+    box-shadow:inset 0vmin 0.2vmin 0.5vmin;
+    font-size: 3.5vmin;
+}
+.delete-dep{
+    font-size: 3vmin;
+    color: var(--highlight);
+    width: fit-content;
+    height: fit-content;
+    background-color: var(--secondary);
+    border: 0px;
+}
+.delete-dep:hover{
+    color: var(--accent2);
+}
+.slide{
+    display: none;
+    position: relative;
+    border: 1px solid black;
+    border-radius: 1vmin;
+    background-color: var(--accent);
+    font-size: 3vmin;
+}
+.slide p{
+    margin: 0;
+    padding-left: 2vmin;
+}
+.slide p:hover{
+    background-color: #cdf5e2;
+    color: var(--txt1);
+    border: 1px solid #060536;
+}
+.slideShow{
+    display: block;
+}
+.flowBlock{
+    margin: 5vmin;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    justify-content: space-around;
+    max-width: 90vw;
+    width: 110vmin;
+    border: 1px solid black;
+    background-color: var(--secondary);
+    border-radius: 3vmin;
+}
+#output{
+    margin: 2vmin;
+    font-size: 3vmin;
+    display: flex;
+    align-self: center;
+    color: var(--txt1);
+    width: 90%;
+    height: 5vmin;
+    align-items: center;
+    background-color: var(--accent);
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 2vmin;
+}
+.symb{
+    text-align: center;
+    width: 3vmin;
+    height: 3vmin;
+    border: 1px solid var(--txt2);
+    border-radius: 2vmin;
+    margin-right: 1vmin;
+}
+#genFlow{
+    font-size: 4vmin;
+    display: flex;
+    justify-self: center;
+    margin: 5vmin;
+    justify-content: center;
+    align-items: center;
+    height: 8vmin;
+    width: 20vmin;
+    background-color: var(--accent2);
+    color: var(--primary);
+    border-radius: 3vmin;
+    border: 1px solid black;
+}
+#genFlow:hover{
+    background-color: #cdf5e2;
+    color: var(--txt1);
+}
+.note{
+    font-size: 3vmin;
+    background-color: #aeadad;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    max-width: 90vw;
+    width: 110vmin;
+    height: fit-content;
+    border-radius: 1vmin;
+    margin-bottom: 15vh;
+}
+.note span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 4vmin;
+    height: 4vmin;
+    margin: 1vmin;
+    border: 1px solid black;
+    border-radius: 2vmin;
+}

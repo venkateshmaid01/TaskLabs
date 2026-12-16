@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./Job.css" rel="StyleSheet">
+</head>
+
+<body>
+    <header class="headr">
+        <h1 id="logo">Task<span class="highlight">Labs</span></h1>
+        <div class="Pbuttons">
+            <button class="Pbtn" id="btn1" data-next="1"><span class="symbs">⌂</span>
+                <p class="hide">Home</p>
+            </button>
+            <button class="Pbtn" id="btn2" data-next="2"><span class="symbs">✧</span>
+                <p class="hide">Add Jobs</p>
+            </button>
+            <button class="Pbtn" id="btn3" data-next="3"><span class="symbs">⚙</span>
+                <p class="hide">Dependecies</p>
+            </button>
+            <button class="Pbtn" id="btn4" data-next="4"><span class="symbs">❖</span>
+                <p class="hide">Workflow</p>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page" id="p1">
+            <h1 class="mainH">Ready To be <span class="tchange">Productive?</span></h1>
+            <h4 class="txt1">Manage Jobs and their Dependecies efficiently</h4>
+            <div class="cards">
+                <div class="card">
+                    <h4>Total Jobs</h4>
+                    <input type="number" class="cardinfo" readonly value="0" id="Tjob">
+                    <button class="cardbtn" data-next="2" id="btn5">add Jobs</button>
+                </div>
+                <div class="card">
+                    <h4>Dependecies</h4>
+                    <input type="number" class="cardinfo" readonly value="0" id="Tdep">
+                    <button class="cardbtn" data-next="3" id="btn6">add Deps</button>
+                </div>
+                <div class="card">
+                    <h4>Ready Jobs</h4>
+                    <input type="text" class="cardinfo" readonly value="No Ready Jobs" id="rdy">
+                    <button class="cardbtn" data-next="4" id="btn7">get Workflow</button>
+                </div>
+                <div class="card">
+                    <h4>Last added</h4>
+                    <input type="text" class="cardinfo" readonly value="No Jobs added" id="Ladd">
+                    <button class="cardbtn" data-next="2" id="btn8">add Jobs</button>
+                </div>
+            </div>
+            <div class="process">
+                <h6>how it works?</h6>
+                <h3>Process</h3>
+                <div>
+                    <span class="pnum">01</span>
+                    <div class="Psteps">
+                        <h4>Add Jobs</h4>
+                        <p>Add jobs that has to be resolved</p>
+                    </div>
+                </div>
+                <p class="arrow">↓</p>
+                <div>
+                    <span class="pnum">02</span>
+                    <div class="Psteps">
+                        <h4>Add Dependecies</h4>
+                        <p>Connect jobs to their Dependecies,forming a graph</p>
+                    </div>
+                </div>
+                <p class="arrow">↓</p>
+                <div>
+                    <span class="pnum">03</span>
+                    <div class="Psteps">
+                        <h4>Generate</h4>
+                        <p>Generate a valid execution order or forkflow for the added jobs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="page" id="p2">
+            <h6 class="stepNum">step 1</h6>
+            <h2 class="stepName">Add Jobs</h2>
+            <p class="stepDecr">add job to be resolved with unique job names</p>
+            <nav class="navbar">
+                <span class="inputs">
+                    <label for="jn">Job Name</label>
+                    <input type="text" name="jn" id="jname" placeholder="enter job name here">
+                </span>
+                <button id="adjBtn" class="addbuttons">+ Add</button>
+            </nav>
+            <div class="jbox">
+                <span>
+                    <h4>Jobs added</h4>
+                    <button class="clearJ" id="clr1">Delete All</button>
+                </span>
+                <ol class="list" id="jlist"></ol>
+            </div>
+        </section>
+        <section class="page" id="p3">
+            <h6 class="stepNum">step 2</h6>
+            <h2 class="stepName">Add Dependecies</h2>
+            <p class="stepDecr">Connect the jobs (prerequisites) with their respective Dependecies</p>
+            <nav class="navbar">
+                <div class="inputs nav1">
+                    <span>
+                        <label for="j1">Job </label>
+                        <input type="text" name="j1" id="Job" value="" class="inpdeps" readonly
+                            placeholder="enter job name here">
+                        <div class="slide">
+                        </div>
+                    </span>
+                    <p>→</p>
+                    <span>
+                        <label for="j2">Dependency</label>
+                        <input type="text" name="j2" id="Dep" value="" class="inpdeps" readonly
+                            placeholder="enter job name here">
+                        <div class="slide">
+                        </div>
+                    </span>
+                </div>
+                <button id="depBtn" class="addbuttons">+ Add</button>
+            </nav>
+            <div class="jbox">
+                <span>
+                    <h4>Dependecies added</h4>
+                    <button class="clearJ" id="clr2">Delete All</button>
+                </span>
+                <ol class="list" id="deplist"></ol>
+            </div>
+        </section>
+        <section class="page" id="p4">
+            <h6 class="stepNum">step 3</h6>
+            <h2 class="stepName">Generate Workflow</h2>
+            <p class="stepDecr">click the <span class="highlight">Generate</span> button to get a valid execution order
+            </p>
+            <div class="flowBlock">
+                <h6 class="stepDecr">Execution order</h6>
+                <div id="output">
+                    <span class="symb">!</span>
+                    <p> No execution order Generated</p>
+                </div>
+            </div>
+            <button id="genFlow">Generate</button>
+            <div class="note">
+                <span>i</span>
+                <p>the execution order is generated using kahn's algorithm for graphs</p>
+            </div>
+        </section>
+    </main>
+    <footer class="foot">
+        <h2>Manage Jobs/Tasks Dependecies efficiently using <span class="highlight">Kahn's algorithm</span></h2>
+    </footer>
+
+    <script src="./Job.js"></script>
+</body>
+
+</html>
